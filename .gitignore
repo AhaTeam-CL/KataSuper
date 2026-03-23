@@ -1,0 +1,15 @@
+.Minecraft/
+
+.idea/
+.gradle/
+build/
+
+DownLoaderTest/
+Kata3Test/
+
+bin/
+dist/
+build/
+out/
+
+.DS_Store

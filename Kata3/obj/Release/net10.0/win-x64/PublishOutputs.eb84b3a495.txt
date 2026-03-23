@@ -1,0 +1,3 @@
+C:\Users\Administrator\Desktop\KataCore\Kata3\bin\Release\net10.0\win-x64\publish\Kata3.dll
+C:\Users\Administrator\Desktop\KataCore\Kata3\bin\Release\net10.0\win-x64\publish\Kata3.deps.json
+C:\Users\Administrator\Desktop\KataCore\Kata3\bin\Release\net10.0\win-x64\publish\Kata3.pdb
